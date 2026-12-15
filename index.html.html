@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of a .NET Developer specializing in C#, ASP.NET Core, Web API and SQL Server.">
+  <title>Satya Swamy | .NET Developer</title>
+  <style>
+    :root { --ink:#172033; --muted:#64748b; --blue:#2563eb; --pale:#eff6ff; --line:#e2e8f0; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Inter,Segoe UI,Arial,sans-serif; color:var(--ink); background:#f8fafc; line-height:1.65; }
+    a { color:inherit; }
+    .wrap { width:min(1050px,92%); margin:auto; }
+    header { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5; }
+    nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.2px; }
+    nav .links { display:flex; gap:22px; flex-wrap:wrap; }
+    nav a { text-decoration:none; color:#475569; font-size:14px; }
+    nav a:hover { color:var(--blue); }
+    .hero { padding:88px 0 76px; background:linear-gradient(135deg,#eff6ff,#fff 65%); }
+    .eyebrow { color:var(--blue); font-weight:700; font-size:13px; text-transform:uppercase; letter-spacing:1.5px; }
+    h1 { font-size:clamp(38px,6vw,62px); line-height:1.08; margin:14px 0; letter-spacing:-1.8px; }
+    .hero p { max-width:700px; color:#475569; font-size:18px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+    .btn { display:inline-block; padding:11px 18px; border-radius:9px; text-decoration:none; font-weight:700; font-size:14px; }
+    .primary { background:var(--blue); color:#fff; }
+    .secondary { border:1px solid #cbd5e1; background:#fff; }
+    section { padding:62px 0; }
+    h2 { font-size:29px; margin:0 0 22px; letter-spacing:-.5px; }
+    .intro { color:var(--muted); max-width:780px; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+    .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:23px; box-shadow:0 5px 18px rgba(15,23,42,.035); }
+    .card h3 { margin:0 0 8px; font-size:18px; }
+    .card p { color:var(--muted); margin:0; }
+    .tags { display:flex; flex-wrap:wrap; gap:9px; margin-top:20px; }
+    .tag { background:var(--pale); color:#1d4ed8; border-radius:999px; padding:6px 11px; font-size:13px; font-weight:600; }
+    .timeline { border-left:2px solid #bfdbfe; padding-left:22px; }
+    .timeline .card { position:relative; margin-bottom:16px; }
+    .timeline .card:before { content:""; width:10px; height:10px; background:var(--blue); border:3px solid #dbeafe; border-radius:50%; position:absolute; left:-30px; top:27px; }
+    .small { font-size:14px; color:var(--muted); }
+    .contact { background:#0f172a; color:#fff; }
+    .contact p { color:#cbd5e1; }
+    .contact a { color:#bfdbfe; }
+    footer { padding:22px 0; text-align:center; color:#94a3b8; font-size:13px; background:#0b1220; }
+    @media(max-width:700px) { nav { align-items:flex-start; padding:16px 0; flex-direction:column; } nav .links { gap:13px; } .grid { grid-template-columns:1fr; } .hero { padding:65px 0; } }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <div class="brand">Satya Swamy</div>
+    <div class="links">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">.NET Developer</div>
+      <h1>Building reliable<br>web applications.</h1>
+      <p>
+        I am a .NET Developer with experience building and maintaining web applications
+        and API-driven solutions using C#, ASP.NET MVC, ASP.NET Core, Web API and SQL Server.
+        My work has focused on KYC journeys, ReKYC and partner onboarding applications.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="#contact">Contact Me</a>
+        <a class="btn secondary" href="#projects">View Project Areas</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About Me</h2>
+      <p class="intro">
+        I work on developing, enhancing and supporting business applications. I have contributed
+        across the eKYC, Partner and Admin modules, and I am currently working on a newer
+        Angular-based ReKYC application while continuing my .NET development work.
+        I enjoy solving application issues, implementing business requirements and working
+        with database-driven features.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" style="background:#fff">
+    <div class="wrap">
+      <h2>Technical Skills</h2>
+      <div class="tags">
+        <span class="tag">C#</span><span class="tag">ASP.NET MVC</span>
+        <span class="tag">ASP.NET Core</span><span class="tag">Web API</span>
+        <span class="tag">.NET</span><span class="tag">SQL Server</span>
+        <span class="tag">Entity Framework</span><span class="tag">JavaScript</span>
+        <span class="tag">jQuery</span><span class="tag">HTML</span>
+        <span class="tag">CSS</span><span class="tag">Angular (learning / current project)</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="card">
+          <h3>.NET Developer — Innodigital Solutions Private Limited</h3>
+          <div class="small">January 2023 – Present</div>
+          <p style="margin-top:12px">
+            Develop and maintain application modules for KYC and partner onboarding journeys.
+            Work across eKYC, ReKYC, Partner and Admin areas, including API integration,
+            SQL Server data operations, bug fixing and application enhancements.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" style="background:#fff">
+    <div class="wrap">
+      <h2>Project Areas</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>eKYC Application Journey</h3>
+          <p>Worked on customer KYC application workflows, application enhancements, integrations and issue resolution.</p>
+        </article>
+        <article class="card">
+          <h3>ReKYC Application</h3>
+          <p>Contributing to a newer ReKYC application, including development of application features and related backend functionality.</p>
+        </article>
+        <article class="card">
+          <h3>Partner Onboarding Journey</h3>
+          <p>Worked on partner onboarding and related portal functionality, validations and application support.</p>
+        </article>
+        <article class="card">
+          <h3>Admin & API Work</h3>
+          <p>Worked on administrative modules, backend APIs, SQL Server operations and production issue fixes.</p>
+        </article>
+      </div>
+      <p class="small" style="margin-top:16px">Project descriptions are kept at a high level and do not include confidential client information or source code.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <h2>Let's Connect</h2>
+      <p>Interested in .NET Developer opportunities and building useful software solutions.</p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/satya-swamy-50a140213" target="_blank" rel="noopener">linkedin.com/in/satya-swamy-50a140213</a></p>
+      <p>Email: <a href="mailto:satyaswamy08@gmail.com">satyaswamy08@gmail.com</a></p>
+      <p>Phone: <a href="tel:+918639532202">+91 8639532202</a></p>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Satya Swamy · .NET Developer</footer>
+</body>
+</html>
